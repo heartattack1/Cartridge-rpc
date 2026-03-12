@@ -1,0 +1,12 @@
+---
+router1:
+  advertise_uri: localhost:3301
+  http_port: 8081
+  roles:
+    - app.roles.loop_a
+
+router2:
+  advertise_uri: localhost:3302
+  http_port: 8082
+  roles:
+    - app.roles.loop_b
